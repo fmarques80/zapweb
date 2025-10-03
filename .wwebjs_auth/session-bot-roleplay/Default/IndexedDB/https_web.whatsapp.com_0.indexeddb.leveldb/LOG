@@ -1,0 +1,13 @@
+2025/10/02-11:36:04.230 58bc Reusing MANIFEST /mnt/d/projetos/zapweb/.wwebjs_auth/session-bot-roleplay/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/10/02-11:36:04.318 58bc Recovering log #36
+2025/10/02-11:36:04.601 58bc Reusing old log /mnt/d/projetos/zapweb/.wwebjs_auth/session-bot-roleplay/Default/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/000036.log 
+2025/10/02-11:36:07.101 591a Manual compaction at level-0 from '\x00\x1e\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x1f\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/10/02-12:00:17.350 666b Level-0 table #42: started
+2025/10/02-12:00:18.157 666b Level-0 table #42: 1206102 bytes OK
+2025/10/02-12:00:18.268 666b Delete type=0 #36
+2025/10/02-12:00:18.293 666b Compacting 1@1 + 1@2 files
+2025/10/02-12:00:19.228 666b Generated table #43@1: 22825 keys, 812596 bytes
+2025/10/02-12:00:19.229 666b Compacted 1@1 + 1@2 files => 812596 bytes
+2025/10/02-12:00:19.297 666b compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/10/02-12:00:19.314 666b Delete type=2 #39
+2025/10/02-12:00:19.314 666b Delete type=2 #42
